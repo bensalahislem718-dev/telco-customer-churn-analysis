@@ -4,7 +4,6 @@ Exploratory analysis of customer churn for a telecom company: which customers le
 
 **Notebook:** [`first_telecom.ipynb`](first_telecom.ipynb) · **Tools:** Python, pandas, matplotlib, seaborn
 
-![Churn rate by contract and internet service](images/churn_contract_internet.png)
 
 ## Key findings
 - **26.5%** of customers churned (1,869 of 7,043). Their monthly charges represent **30.5%** of the monthly revenue of the whole base.
